@@ -3,7 +3,7 @@
 
 - **Target Audience:** Jogadores casuais, adolescentes e jovens adultos que gostam de jogos simples e desafiadores  
 - **Game Type:** Single-player casual game  
-- **Target Platforms:** PC e Web (possível expansão para mobile)  
+- **Target Platforms:** Web
 - **Genre:** Puzzle/Arcade  
 - **Number of Players:** 1  
 - **Projected Release Date:** 11 / 06 / 2025  
@@ -21,13 +21,11 @@ A proposta é gerar uma experiência divertida e levemente desafiadora com mecâ
 
 ## Feature Set ##
 - Labirinto com layouts que mudam após cada queijo coletado  
-- Pontuação contínua baseada em queijos coletados  
 - Efeito visual de "balanço do caminhão" ao trocar o labirinto  
 - Dificuldade progressiva: velocidade do rato aumenta ou tempo reduz  
 - Estética simples com arte inspirada em papelão/desenhos feitos à mão  
 - Efeitos sonoros básicos (balanço, rato correndo, pegando queijo)  
-- Fase única com múltiplos labirintos (diferencial principal)  
-- Sistema de game over baseado em tempo ou armadilhas (opcional)  
+- Fase única com múltiplos labirintos (diferencial principal)
 
 ---
 
@@ -48,35 +46,33 @@ O principal concorrente seriam jogos de labirinto com geração procedural, mas 
 
 ## Innovation/Creativity ##
 - Ambientação criativa: rato em uma caixa dentro de um caminhão em movimento  
-- Mecânica de troca de cenário justificada narrativamente com o "balanço do caminhão"  
-- Reutilização criativa de uma única fase com mudanças constantes no layout  
-- Visual com identidade forte e simples de produzir  
+- Mecânica de troca de cenário justificada narrativamente com o "balanço do caminhão"   
 - Proposta de desafio infinito com progressão suave  
 
 ---
 
 ## Scope Management ##
 
-### Green Light (essencial):
+### Green Light:
 - Movimentação do rato  
 - Troca de labirintos ao pegar queijo  
 - Pontuação simples  
 - Visual básico e efeitos sonoros essenciais  
-- 5 a 10 layouts de labirinto pré-definidos  
+- 5 a 10 layouts de labirinto pré-definidos ou geração automática do labirinto
 
-### Yellow Light (se houver tempo):
+### Yellow Light:
 - Obstáculos simples (buracos, armadilhas)  
 - Dificuldade progressiva (velocidade ou tempo)  
 - Animações mais elaboradas do balanço  
 - Tela de ranking/local score  
 
-### Red Light (evitar por enquanto):
+### Red Light:
 - Multiplayer  
 - Geração procedural de labirintos  
 - Loja ou sistema de customização  
 - Narrativa complexa  
 
-### Timeline (exemplo):
+### Timeline:
 - **Semana 1:** Conceito fechado, arte base e layouts iniciais  
 - **Semana 2:** Programação da movimentação e troca de labirinto  
 - **Semana 3:** Efeitos sonoros, HUD de pontuação, polimento  
